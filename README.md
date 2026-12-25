@@ -1,16 +1,24 @@
-## Hi there 👋
+# Sup, I'm Ribfit469 ⌨️
 
-<!--
-**Ribfit469/Ribfit469** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Less talk, more commits.
 
-Here are some ideas to get you started:
+I'm a graphics programmer. Always be shipping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- TypeScript, React & Node.js
+- HTML & CSS
+- Kotlin & Android
+- JavaScript & Node.js
+- Scala
+- Python & SQL
+
+## About me
+
+- 🔭 Currently building my dotfiles
+- 🗣️ Learning French
+
+## When I'm not coding
+
+- Into baking and dogs
+- Happiest with a coffee and a blank page
